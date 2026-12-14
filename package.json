@@ -17,7 +17,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "Purple Amoled 2026",
+        "label": "Amoled",
         "uiTheme": "vs-dark",
         "path": "./themes/Purple Amoled 2026-color-theme.json"
       }
