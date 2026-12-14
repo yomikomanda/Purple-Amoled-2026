@@ -1,0 +1,26 @@
+{
+  "name": "purple-amoled-2026",
+  "displayName": "Purple Amoled 2026",
+  "description": "The default Dark 2026 theme with black background and purple accents",
+  "version": "0.0.1",
+  "publisher": "YomikoManda",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com"
+  },
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Purple Amoled 2026",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Purple Amoled 2026-color-theme.json"
+      }
+    ]
+  }
+}
